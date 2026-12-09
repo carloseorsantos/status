@@ -13,7 +13,7 @@
     "time": 216,
     "timeDay": 276,
     "timeWeek": 202,
-    "timeMonth": 205,
+    "timeMonth": 207,
     "timeYear": 216,
     "dailyMinutesDown": {}
   },
@@ -22,17 +22,17 @@
     "url": "https://www.heeey.click/api/health",
     "icon": "https://icons.duckduckgo.com/ip3/www.heeey.click.ico",
     "slug": "app-and-database",
-    "status": "down",
-    "uptime": "96.42%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "90.30%",
-    "uptimeMonth": "91.23%",
-    "uptimeYear": "96.42%",
-    "time": 3577,
-    "timeDay": 3958,
-    "timeWeek": 3371,
-    "timeMonth": 3681,
-    "timeYear": 3577,
+    "status": "up",
+    "uptime": "95.97%",
+    "uptimeDay": "64.51%",
+    "uptimeWeek": "85.23%",
+    "uptimeMonth": "90.07%",
+    "uptimeYear": "95.97%",
+    "time": 3573,
+    "timeDay": 3731,
+    "timeWeek": 3361,
+    "timeMonth": 3670,
+    "timeYear": 3573,
     "dailyMinutesDown": {
       "2026-11-12": 206,
       "2026-11-15": 172,
@@ -43,7 +43,9 @@
       "2026-11-28": 178,
       "2026-11-30": 1324,
       "2026-12-03": 621,
-      "2026-12-02": 357
+      "2026-12-02": 357,
+      "2026-12-09": 264,
+      "2026-12-08": 247
     }
   },
   {
@@ -60,7 +62,7 @@
     "time": 235,
     "timeDay": 331,
     "timeWeek": 173,
-    "timeMonth": 169,
+    "timeMonth": 172,
     "timeYear": 235,
     "dailyMinutesDown": {}
   },
@@ -78,7 +80,7 @@
     "time": 165,
     "timeDay": 367,
     "timeWeek": 190,
-    "timeMonth": 165,
+    "timeMonth": 161,
     "timeYear": 165,
     "dailyMinutesDown": {}
   }
